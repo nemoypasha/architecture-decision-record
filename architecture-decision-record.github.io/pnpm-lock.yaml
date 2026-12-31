@@ -31,8 +31,8 @@ importers:
         version: 6.0.0
     devDependencies:
       '@sveltejs/adapter-static':
-        specifier: ^3.0.10
-        version: 3.0.10(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@5.1.1(svelte@5.57.0)(vite@6.4.3))(svelte@5.57.0)(typescript@5.9.3)(vite@6.4.3))
+        specifier: ^3.0.11
+        version: 3.0.11(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@5.1.1(svelte@5.57.0)(vite@6.4.3))(svelte@5.57.0)(typescript@5.9.3)(vite@6.4.3))
       '@sveltejs/kit':
         specifier: ^2.70.2
         version: 2.70.3(@sveltejs/vite-plugin-svelte@5.1.1(svelte@5.57.0)(vite@6.4.3))(svelte@5.57.0)(typescript@5.9.3)(vite@6.4.3)
@@ -235,6 +235,7 @@ packages:
   '@lilydesignsystem/svelte-headless@0.1.0':
     resolution: {integrity: sha512-cB4/baunQqs/rrW7xY1jt3Nw3dJEbPD+JjQNsZY9kBlLALOSUoCnkfdo229RUj5Vamc099FvPsYXx4RKi0Siuw==}
     engines: {node: '=26'}
+    deprecated: Known clinical safety defects (hazard log 4 to 7); upgrade to 0.17.0 or later.
     peerDependencies:
       svelte: ^5.0.0
 
@@ -424,8 +425,8 @@ packages:
     peerDependencies:
       acorn: ^8.9.0
 
-  '@sveltejs/adapter-static@3.0.10':
-    resolution: {integrity: sha512-7D9lYFWJmB7zxZyTE/qxjksvMqzMuYrrsyh1f4AlZqeZeACPRySjbC3aFiY55wb1tWUaKOQG9PVbm74JcN2Iew==}
+  '@sveltejs/adapter-static@3.0.11':
+    resolution: {integrity: sha512-DyX1bWx9uiPxzq7Mr+jnxqY+w3UhE3pYy5D1LcfdS++2KZTHSZBD60BoP44LjVgtGILfeOQCF8ESqzmLVrz4Ng==}
     peerDependencies:
       '@sveltejs/kit': ^2.0.0
 
@@ -959,7 +960,7 @@ snapshots:
     dependencies:
       acorn: 8.18.0
 
-  '@sveltejs/adapter-static@3.0.10(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@5.1.1(svelte@5.57.0)(vite@6.4.3))(svelte@5.57.0)(typescript@5.9.3)(vite@6.4.3))':
+  '@sveltejs/adapter-static@3.0.11(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@5.1.1(svelte@5.57.0)(vite@6.4.3))(svelte@5.57.0)(typescript@5.9.3)(vite@6.4.3))':
     dependencies:
       '@sveltejs/kit': 2.70.3(@sveltejs/vite-plugin-svelte@5.1.1(svelte@5.57.0)(vite@6.4.3))(svelte@5.57.0)(typescript@5.9.3)(vite@6.4.3)
 
